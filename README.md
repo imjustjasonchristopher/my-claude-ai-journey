@@ -36,5 +36,3 @@ Testing it by creating COMPTIA A+ study guide flashcards:
 Research Results:
 
 <img width="740" height="383" alt="10  a+flashcards" src="https://github.com/user-attachments/assets/3f1dfd75-fed2-4f37-b530-e0a55162b958" />
-
-5.
