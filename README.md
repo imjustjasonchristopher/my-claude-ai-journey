@@ -22,15 +22,19 @@ Learned about Skills, Connectors, and Plugins. The use of these customizable set
 3. Learned the significance, when to properly use it, and how to enable the Research function. Basically for tasks that require in-depth surfing and comprehensive analysis.
 
 When to use Research:
+
 <img width="581" height="321" alt="Image" src="https://github.com/user-attachments/assets/f4c78c8d-933b-4a08-bafe-e8dc736f4828" />
 
 How to enable Research:
+
 <img width="542" height="257" alt="7  research2" src="https://github.com/user-attachments/assets/5c0100e6-f922-4974-b7a9-13623da414a5" />
 
 Testing it by creating COMPTIA A+ study guide flashcards:
+
 <img width="571" height="376" alt="8  research3" src="https://github.com/user-attachments/assets/1566e4c0-ffe7-4dd6-92b3-9d37a24903a8" />
 
 Research Results:
+
 <img width="740" height="383" alt="10  a+flashcards" src="https://github.com/user-attachments/assets/3f1dfd75-fed2-4f37-b530-e0a55162b958" />
 
 5.
